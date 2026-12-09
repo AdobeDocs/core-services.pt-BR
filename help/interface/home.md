@@ -8,9 +8,6 @@ role: Admin
 level: Experienced
 exl-id: aedad5cb-3282-4a97-8e7e-6d65f7b75ba9
 TQID: 'https://experienceleague.adobe.com/7vFfu0DyoTnsrlrWVApm0LLW4jsC0LoXb55jJ3jdxeY'
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -20,7 +17,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 14%
@@ -38,11 +35,11 @@ A CX Enterprise reúne aplicativos para cada estágio do ciclo de vida da experi
 | Recurso | O que você pode fazer |
 | --- | --- |
 | Orquestrar o trabalho com agentes de IA | Use o [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/coworker/overview) para automatizar a experiência do cliente e os fluxos de trabalho de marketing, com agentes que atuam dentro das medidas de proteção definidas. |
-| Envolva os clientes em tempo real | Unifique os dados do cliente e organize jornadas personalizadas com o [Adobe Real-Time CDP](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=pt-BR) e o [Adobe Journey Optimizer](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/get-started/get-started) e teste e personalize experiências com o [Adobe Target](https://experienceleague.adobe.com/docs/target.html?lang=pt-BR). |
-| Criar e gerenciar conteúdo em escala | Planeje, produza e administre conteúdo com o [Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/pt-br/docs/genstudio-for-performance-marketing/user-guide/get-started), [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=pt-BR) e [Adobe Workfront](https://experienceleague.adobe.com/pt-br/docs/workfront/using/basics/home/home). |
+| Envolva os clientes em tempo real | Unifique os dados do cliente e organize jornadas personalizadas com o [Adobe Real-Time CDP](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=pt-BR) e o [Adobe Journey Optimizer](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/get-started/get-started) e teste e personalize experiências com o [Adobe Target](https://experienceleague.adobe.com/docs/target.html). |
+| Criar e gerenciar conteúdo em escala | Planeje, produza e administre conteúdo com o [Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/get-started), [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=pt-BR) e [Adobe Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/home/home). |
 | Medir e otimizar | Analisar dados de experiência entre aplicativos com o [Adobe Analytics](https://experienceleague.adobe.com/docs/analytics.html?lang=pt-BR). |
-| Vender online | Execute o comércio digital com o [Adobe Commerce](https://experienceleague.adobe.com/docs/commerce.html?lang=pt-BR). |
-| Proteger e expandir a visibilidade da marca | Monitore e melhore como sua marca aparece em conversas e pesquisas orientadas por IA com a [Adobe Brand Visibility](https://experienceleague.adobe.com/pt-br/docs/brand-visibility/using/essentials/overview). |
+| Vender online | Execute o comércio digital com o [Adobe Commerce](https://experienceleague.adobe.com/docs/commerce.html). |
+| Proteger e expandir a visibilidade da marca | Monitore e melhore como sua marca aparece em conversas e pesquisas orientadas por IA com a [Adobe Brand Visibility](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/overview). |
 | Gerenciar dados e governança | Coletar, controlar e ativar dados entre aplicativos no [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform.html?lang=pt-BR). |
 
 {style="table-layout:auto"}

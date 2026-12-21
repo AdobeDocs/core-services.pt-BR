@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
+source-git-commit: 9c7dcad8306e5407879e6cdb689a755728827e56
 workflow-type: tm+mt
 source-wordcount: '872'
 ht-degree: 35%
@@ -47,11 +47,11 @@ Saiba onde as atualizações de documentação ocorrem para a interface central 
 
 ## Julho de 2026
 
-* Adicionadas as [notas de versão de julho de 2026](release-notes.md) para o suporte do CX Enterprise ao [Federated Guest Access](https://helpx.adobe.com/br/business/enterprise/using/federated-guest-access.html), incluindo a alternância de conta para usuários convidados a partir do alternador de Organização.
+* Adicionadas as [notas de versão de julho de 2026](release-notes.md) para o suporte do CX Enterprise ao [Federated Guest Access](https://helpx.adobe.com/business/enterprise/using/federated-guest-access.html), incluindo a alternância de conta para usuários convidados a partir do alternador de Organização.
 
 ## Junho de 2026
 
-* [Monitoramento da IA do Agentic](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-ai/experience-cloud-ai/overview/monitoring) publicado com cobertura dos painéis de monitoramento do Uso de licenças e da IA do Agentic, incluindo Visão geral, Usuários, Feedback e Créditos da IA, reprodução de conversa e permissões para usuários de governança.
+* [Monitoramento da IA do Agentic](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/monitoring) publicado com cobertura dos painéis de monitoramento do Uso de licenças e da IA do Agentic, incluindo Visão geral, Usuários, Feedback e Créditos da IA, reprodução de conversa e permissões para usuários de governança.
 * Adicionadas as notas de versão de [junho de 2026](release-notes.md) para o monitoramento do uso de IA de agente.
 
 ## Maio de 2026
@@ -60,16 +60,16 @@ Atualizações de abril e maio para o guia de interface central do CX Enterprise
 
 * Documentação de reformulação da Experience Cloud para **CX Enterprise** em todo o guia, incluindo descrições, texto de link e metadados de marca automática.
 * Adicionadas as notas de versão de [abril de 2026](release-notes.md) para a página inicial atualizada em `https://experience.adobe.com/home` (atualização da interface, modo escuro e melhorias de acessibilidade).
-* Atualização do [Agentic AI no CX Enterprise](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai): Adobe Marketing Agent for Microsoft 365 Copilot, recursos de agente revisados e uma coluna **Dados de Integridade/HIPAA-ready** na tabela de agente de aplicativos existentes.
+* Atualização do [Agentic AI no CX Enterprise](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai): Adobe Marketing Agent for Microsoft 365 Copilot, recursos de agente revisados e uma coluna **Dados de Integridade/HIPAA-ready** na tabela de agente de aplicativos existentes.
 * Pequenas atualizações na [Coleta de dados regional](../data-collection/rdc.md), [Validar o encaminhamento do nome do host](../data-collection/adobe-managed-cert.md) e [Terminologia](terms.md).
 
 ## Março de 2026
 
-Adicionado [consumo de créditos e trabalhos de IA](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-ai/experience-cloud-ai/overview/ai-credit-consumption)
+Adicionado [consumo de créditos e trabalhos de IA](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/ai-credit-consumption)
 
 ## Novembro de 2025
 
-Atualizações para a [IA de agente na CX Enterprise](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai)
+Atualizações para a [IA de agente na CX Enterprise](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai)
 
 ## Outubro de 2025
 
@@ -116,7 +116,7 @@ Atualização das [perguntas frequentes sobre administração](faq.md) com infor
 ## 28 de outubro de 2021
 
 | Recurso | Descrição |
-| ------- | ------- |
+| --- | --- |
 | Página inicial | As informações do rodapé da página inicial do CX Enterprise foram movidas para o cartão de perfil do usuário, incluindo os Avisos legais e a seleção de idioma em Preferências. |
 | Painéis AEP | O [!DNL Helios Lite] fornece recomendações de gráfico dentro do fluxo de trabalho de criação de dispositivos da Experience Platform. Dada uma seleção de dados (atualmente uma seleção de dados de variável única), o helios recomenda uma visualização apropriada para acompanhar essa seleção de dados. |
 | Painéis AEP | O [!DNL Instory] fornece narração escrita e legendas para gráficos com base em aprendizado de máquina. Essas funcionalidades decoram os gráficos na página de Painéis AEP com marcadores relevantes, chamando atenção para grandes alterações e incidentes nos dados em gráfico. |
@@ -124,7 +124,7 @@ Atualização das [perguntas frequentes sobre administração](faq.md) com infor
 ## 13 de outubro de 2021
 
 | Recurso | Descrição |
-| ------- | ------- |
+| --- | --- |
 | Pesquisa unificada | A Pesquisa unificada continua a adicionar tipos de objetos ao índice de pesquisa. Nesta atualização, a pesquisa global agora busca em todo o conteúdo da Experience League e nos seguintes tipos de objetos do Journey Optimizer: <ul><li>Conjuntos de dados</li><li>Destinos</li><li>Consultas</li><li>Esquemas</li><li>Segmentos</li><li>Fontes</li><li>Ofertas</li><li>Componentes</li><li>Mensagens</li><li>Jornadas</li></ul> |
 | Consentimento de dados de uso do produto | Após um logon inicial, você é solicitado a enviar preferências sobre como o Adobe pode fornecer conteúdo útil e personalizado, como tutoriais, guias, dicas rápidas, recomendações, vídeos instrutivos e muito mais, com base nos dados de uso do produto do CX Enterprise. Essa solicitação também inclui uma atualização das suas preferências para a coleta e uso desses dados em <https://experience.adobe.com/preferences>. |
 
@@ -146,7 +146,7 @@ Atualização da [página de aterrissagem](../home.md) com uma nova ajuda para a
 
 ## 19 de agosto de 2020
 
-Atualização de [Exibir detalhes do usuário do CX Enterprise (Ferramenta administrativa)](../administration/admin-tool-experience-cloud.md) com informações de políticas.
+Atualização de [Exibir detalhes do usuário do CX Enterprise (Ferramenta administrativa)](../administration/admin-tool.md) com informações de políticas.
 
 ## 19 de maio de 2020
 
@@ -165,7 +165,7 @@ Atualização do [encaminhamento de validação do nome do host](../data-collect
 
 ## 20 de fevereiro de 2020
 
-Adicionado [Exibir detalhes do usuário do CX Enterprise (Ferramenta administrativa)](../administration/admin-tool-experience-cloud.md).
+Adicionado [Exibir detalhes do usuário do CX Enterprise (Ferramenta administrativa)](../administration/admin-tool.md).
 
 ## Atualizado: 5/9/2018
 
@@ -210,4 +210,3 @@ Adição de [Perguntas frequentes sobre o CX Enterprise](faq.md) para administra
 ## 22 de maio de 2014
 
 Adição de documentação para [Públicos-alvo](../services/audiences/overview.md)
-

@@ -5,10 +5,10 @@ breadcrumb-title: Interface e administração do CX Enterprise
 title: Guia de administração e interface da CX Enterprise
 description: Saiba mais sobre a interface e a administração do CX Enterprise. Procure tópicos sobre IA, administração, serviços compartilhados, coleta de dados, cookies, notas de versão e perguntas frequentes.
 index: true
-source-git-commit: 8a12be4ae959319068585c1593d2ddfe24ffc0c3
+source-git-commit: fd34ce3c983478c3efe2358b6fc90b30574936ce
 workflow-type: tm+mt
 source-wordcount: '214'
-ht-degree: 55%
+ht-degree: 57%
 ---
 # Interface e administração do CX Enterprise {#interface}
 
@@ -19,7 +19,7 @@ ht-degree: 55%
   + [Preferências e notificações da conta](/help/interface/features/account-preferences.md)
   + [Suporte a navegador e idioma](/help/interface/browser-language.md)
   + [Gerenciamento de usuários e de produtos](/help/interface/administration/admin-console.md)
-  + [Ferramenta de administração](/help/interface/administration/admin-tool-experience-cloud.md)
+  + [Ferramenta de administração](/help/interface/administration/admin-tool.md)
   + [Organizações e vinculação de contas](/help/interface/administration/organizations.md)
   + [Integrações](/help/interface/administration/integrations.md)
   + [Pesquisa unificada](/help/interface/features/search.md)

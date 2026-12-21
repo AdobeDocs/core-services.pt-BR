@@ -67,49 +67,49 @@ Estes são recursos que você pode precisar ao começar a usar o administrador n
 
 | Link de ajuda | Descrição |
 | ------- | ------ |
-| [Configurar identidade e logon único](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/set-up-identity-with-sso.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL Configurações]** <br> Saiba como configurar as contas dos seus usuários com tipos de ID diferentes com ou sem logon único (SSO). Configure o SSO para o software Adobe, defina as configurações do SAML e passe pelas perguntas e erros mais comuns. |
-| [Configurar organização via relação de confiança de diretório](https://helpx.adobe.com/business/enterprise/directories-domains-access/directory-trusting/directory-trusting-overview.html) | Autentique seus usuários em um domínio já reivindicado por outra organização. Para obter informações sobre como localizar e alternar organizações, consulte [Organizações na CX Enterprise](organizations.md). |
-| [Configurações de autenticação](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/manage-authentication-settings.html) | O Admin Console oferece suporte a vários níveis de proteção por senha e políticas para garantir a segurança. Você pode especificar um nível de proteção de senha para aplicar a todos os usuários em sua organização. |
-| [Contatos de privacidade e segurança](https://helpx.adobe.com/business/enterprise/setup-onboarding/explore-adobe-admin-console/add-security-contacts.html) | Proteja os dados de sua organização e de seus usuários. Se ocorrer um incidente de segurança envolvendo nossas soluções de software, as notificações serão enviadas aos responsáveis pela conformidade apropriados. As empresas têm pessoal cuja função é específica para proteção de dados, integridade e outros assuntos de conformidade. Portanto, as informações de contato dessa equipe são essenciais para ajudar a garantir uma notificação imediata no caso de um incidente de segurança. |
+| [Configurar identidade e logon único](https://helpx.adobe.com/br/business/enterprise/identity-sso/set-up-identity/set-up-identity-with-sso.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL Configurações]** <br> Saiba como configurar as contas dos seus usuários com tipos de ID diferentes com ou sem logon único (SSO). Configure o SSO para o software Adobe, defina as configurações do SAML e passe pelas perguntas e erros mais comuns. |
+| [Configurar organização via relação de confiança de diretório](https://helpx.adobe.com/br/business/enterprise/directories-domains-access/directory-trusting/directory-trusting-overview.html) | Autentique seus usuários em um domínio já reivindicado por outra organização. Para obter informações sobre como localizar e alternar organizações, consulte [Organizações na CX Enterprise](organizations.md). |
+| [Configurações de autenticação](https://helpx.adobe.com/br/business/enterprise/identity-sso/set-up-identity/manage-authentication-settings.html) | O Admin Console oferece suporte a vários níveis de proteção por senha e políticas para garantir a segurança. Você pode especificar um nível de proteção de senha para aplicar a todos os usuários em sua organização. |
+| [Contatos de privacidade e segurança](https://helpx.adobe.com/br/business/enterprise/setup-onboarding/explore-adobe-admin-console/add-security-contacts.html) | Proteja os dados de sua organização e de seus usuários. Se ocorrer um incidente de segurança envolvendo nossas soluções de software, as notificações serão enviadas aos responsáveis pela conformidade apropriados. As empresas têm pessoal cuja função é específica para proteção de dados, integridade e outros assuntos de conformidade. Portanto, as informações de contato dessa equipe são essenciais para ajudar a garantir uma notificação imediata no caso de um incidente de segurança. |
 
 ### Gerenciamento de usuários {#user-management}
 
 | Link de ajuda | Descrição |
 | ------- | ------- |
-| [Redefinir Adobe ID](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/cant-sign-in-to-adobe-account.html) | Saia e clique em **[!UICONTROL Obter ajuda para entrar]** > **[!UICONTROL Redefinir sua senha]**. |
-| [Gerenciar vários usuários](https://helpx.adobe.com/business/enterprise/users/users-and-groups/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL Usuários]** <br>Saiba como gerenciar vários usuários por meio do carregamento em massa de CSV para a Admin Console. |
-| [Tipos de identidade](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html) | Os tipos de identidade permitem que a organização tenha diferentes níveis de controle sobre as contas e os dados dos usuários. Sua escolha de modelo de identidade afeta como sua organização armazena e compartilha ativos. Embora os modelos do Federated ID e do Enterprise ID sejam criados e gerenciados pela organização, as Adobe IDs são criadas e gerenciadas pelo indivíduo. |
-| [Ferramenta de Sincronização de Usuário](https://helpx.adobe.com/business/enterprise/users/users-and-groups/user-sync.html) (UST) | A Ferramenta de sincronização de usuários do Adobe é um aplicativo de desktop usado para automatizar a sincronização de dados de usuários entre o sistema de gerenciamento de identidades de uma organização (como o Ative Diretory) e a Adobe Admin Console. A ferramenta permite que os administradores simplifiquem o provisionamento, as atualizações e a desativação de usuários nos produtos da Adobe. |
+| [Redefinir Adobe ID](https://helpx.adobe.com/br/account/individual/sign-in-and-security/security-and-recovery/cant-sign-in-to-adobe-account.html) | Saia e clique em **[!UICONTROL Obter ajuda para entrar]** > **[!UICONTROL Redefinir sua senha]**. |
+| [Gerenciar vários usuários](https://helpx.adobe.com/br/business/enterprise/users/users-and-groups/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL Usuários]** <br>Saiba como gerenciar vários usuários por meio do carregamento em massa de CSV para a Admin Console. |
+| [Tipos de identidade](https://helpx.adobe.com/br/business/enterprise/identity-sso/set-up-identity/identity-types.html) | Os tipos de identidade permitem que a organização tenha diferentes níveis de controle sobre as contas e os dados dos usuários. Sua escolha de modelo de identidade afeta como sua organização armazena e compartilha ativos. Embora os modelos do Federated ID e do Enterprise ID sejam criados e gerenciados pela organização, as Adobe IDs são criadas e gerenciadas pelo indivíduo. |
+| [Ferramenta de Sincronização de Usuário](https://helpx.adobe.com/br/business/enterprise/users/users-and-groups/user-sync.html) (UST) | A Ferramenta de sincronização de usuários do Adobe é um aplicativo de desktop usado para automatizar a sincronização de dados de usuários entre o sistema de gerenciamento de identidades de uma organização (como o Ative Diretory) e a Adobe Admin Console. A ferramenta permite que os administradores simplifiquem o provisionamento, as atualizações e a desativação de usuários nos produtos da Adobe. |
 | [Exibir detalhes do usuário (Ferramenta Administrativa)](admin-tool.md) | Exiba uma lista classificável e filtrável de todos os usuários e políticas da CX Enterprise com detalhes na [!UICONTROL Ferramenta do administrador]. |
 
 ### Relatórios e logs {#reports-and-logs}
 
 | Link de ajuda | Descrição |
 | ------- | ------- |
-| [Log de auditoria](https://helpx.adobe.com/business/enterprise/reports-logs/audit-logs.html) | **[!UICONTROL Insights]** > **[!UICONTROL Logs]** > **[!UICONTROL Log de auditoria]** <br> Rastreie todas as alterações feitas na Admin Console. |
+| [Log de auditoria](https://helpx.adobe.com/br/business/enterprise/reports-logs/audit-logs.html) | **[!UICONTROL Insights]** > **[!UICONTROL Logs]** > **[!UICONTROL Log de auditoria]** <br> Rastreie todas as alterações feitas na Admin Console. |
 
 ## Recursos específicos do aplicativo {#application-specific-resources}
 
 Esses links ajudam a encontrar informações de administração para aplicativos CX Enterprise específicos.
 
-* [Analytics](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-console/home)
+* [Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics/admin/admin-console/home)
 * [Customer Journey Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/technotes/access-control)
-* [Audience Manager](https://experienceleague.adobe.com/en/docs/audience-manager/user-guide/features/administration/admin-console-migration)
+* [Audience Manager](https://experienceleague.adobe.com/pt-br/docs/audience-manager/user-guide/features/administration/admin-console-migration)
 * [Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/gs-permissions)
-* [Campaign Standard](https://experienceleague.adobe.com/en/docs/campaign-web/acs-to-ac/user-management-acs)
-* [Comércio](https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/ims/adobe-ims-config)
-* [Dynamic Media Classic](https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
+* [Campaign Standard](https://experienceleague.adobe.com/pt-br/docs/campaign-web/acs-to-ac/user-management-acs)
+* [Comércio](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/start/admin/ims/adobe-ims-config)
+* [Dynamic Media Classic](https://experienceleague.adobe.com/pt-br/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
 * [Experience Manager as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console)
-* [Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/ui/overview) e [Coleção de dados](https://experienceleague.adobe.com/en/docs/experience-platform/tags/admin/user-permissions)
-* [GenStudio para Marketing de performance](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
-* [Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/access-control/permissions)
-* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/admin/user-management)
-* [Journey Orchestration](https://experienceleague.adobe.com/en/docs/journeys/using/starting-with-journeys/access-management) (herdado)
-* [Marketo Engage](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)
-* [Marketo Measure](https://experienceleague.adobe.com/en/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
-* [Marketing Campaign Analytics](https://experienceleague.adobe.com/en/docs/marketing-campaign-analytics/using/data-governance/access-controls)
-* [Target](https://experienceleague.adobe.com/en/docs/target/using/administer/start-target)
-* [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console)
+* [Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/access-control/ui/overview) e [Coleção de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/admin/user-permissions)
+* [GenStudio para Marketing de performance](https://experienceleague.adobe.com/pt-br/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
+* [Journey Optimizer](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/access-control/permissions)
+* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-b2b/user/admin/user-management)
+* [Journey Orchestration](https://experienceleague.adobe.com/pt-br/docs/journeys/using/starting-with-journeys/access-management) (herdado)
+* [Marketo Engage](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)
+* [Marketo Measure](https://experienceleague.adobe.com/pt-br/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
+* [Marketing Campaign Analytics](https://experienceleague.adobe.com/pt-br/docs/marketing-campaign-analytics/using/data-governance/access-controls)
+* [Target](https://experienceleague.adobe.com/pt-br/docs/target/using/administer/start-target)
+* [Workfront](https://experienceleague.adobe.com/pt-br/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console)
 
 A maioria da ajuda da Admin Console para todos os aplicativos da Adobe está no [Guia de administração de empresas e equipes](https://helpx.adobe.com/br/enterprise/admin-guide.html).
 
